@@ -1,0 +1,24 @@
+# Visual Studio & VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Build outputs 
+[Dd]ebug/
+[Rr]elease/
+[Xx]64/
+[Xx]86/
+[Bb]in/
+[Oo]bj/
+/SuperMarioBros3/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.exe
+
+# NuGet packages (máy khác chỉ cần Restore từ packages.config)
+packages/
